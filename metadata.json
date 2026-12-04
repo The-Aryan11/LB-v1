@@ -1,0 +1,6 @@
+{
+  "name": "Lavenshine Blossom Bakery",
+  "description": "Artisanal cakes, cupcakes, pastries, and handcrafted bakes by Lavenshine Blossom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
